@@ -1,0 +1,143 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #800000;
+    color: #F5F5DC;
+}
+
+header {
+    background-color: #800000;
+    color: #F5F5DC;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 10px 25px;
+    margin: 0 5px;
+    background-color: #F5F5DC;
+    color: #800000;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #e6e0c9;
+    color: #4d0000;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #F5F5DC;
+    color: #800000;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+main:hover {
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    color: #800000;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background-color: #f0e6d2;
+    padding: 12px 20px;
+    margin-bottom: 12px;
+    border-left: 5px solid #800000;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+ul li:hover {
+    background-color: #e8dfc4;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #800000;
+    font-weight: bold;
+}
+
+ul li a:hover {
+    color: #4d0000;
+}
+
+button,
+.btn {
+    padding: 10px 25px;
+    background-color: #F5F5DC;
+    color: #800000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #e6e0c9;
+    color: #4d0000;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #800000;
+    color: #F5F5DC;
+    font-size: 0.9rem;
+    border-top: 2px solid #F5F5DC;
+    margin-top: 40px;
+    box-shadow: 0 -3px 6px rgba(0, 0, 0, 0.2);
+}
+
+footer a {
+    color: #F5F5DC;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 5px;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #dcd5c9;
+}
+
+@media (max-width: 768px) {
+    nav a {
+        padding: 8px 15px;
+        margin: 5px 2px;
+    }
+    main {
+        margin: 20px;
+        padding: 20px;
+    }
+}
